@@ -1,22 +1,22 @@
 {
- "fetched": 103,
- "processed": 59,
+ "fetched": 100,
+ "processed": 90,
  "counts": {
-  "A": 1,
+  "A": 0,
   "B": 0,
-  "drop": 58,
+  "drop": 90,
   "retry": 0,
   "gave_up": 0
  },
  "source_errors": {
-  "arxiv": "GET failed: https://export.arxiv.org/api/query?search_query=abs%3A%22discrete+logarithm%22+AND+abs%3Aquantum&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending: The read operation timed out"
+  "arxiv": "GET failed: https://export.arxiv.org/api/query?search_query=abs%3A%22discrete+logarithm%22+AND+abs%3Aquantum&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending: HTTP Error 403: Forbidden"
  },
- "auto_applied": 1,
+ "auto_applied": 0,
  "held": 0,
  "gate": {
   "ok": true
  },
  "queue_size": 0,
  "dry": false,
- "run_at": "2026-11-23T05:30:22+00:00"
+ "run_at": "2026-12-02T05:26:28+00:00"
 }
