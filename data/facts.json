@@ -80,13 +80,13 @@
   "kind": "pq",
   "topic": "1Password",
   "answer": "partial",
-  "quote": "We will provide updates in the future as we migrate other parts of our infrastructure to support PQC, as we firmly believe that cryptographic designs should be done in the public.",
+  "quote": "We are thrilled to announce the first major milestone in our post-quantum cryptography (PQC) journey, the successful deployment of PQC on 1Password's web application.",
   "models": {
    "primary": "gemini-3.5-flash-lite",
    "secondary": "gemini-3.1-flash-lite"
   },
   "url": "https://1password.com/blog/post-quantum-cryptography",
-  "checked": "2026-11-18"
+  "checked": "2026-12-17"
  },
  "IPsec VPNs": {
   "kind": "pq",
