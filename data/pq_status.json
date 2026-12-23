@@ -1,1 +1,9 @@
-{}
+{
+ "Ethereum": {
+  "pq_status": "partial",
+  "release": "v1.17.12",
+  "repo": "ethereum/go-ethereum",
+  "keyword": "Post-Quantum",
+  "published": "2026-12-23"
+ }
+}
