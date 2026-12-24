@@ -104,13 +104,13 @@
   "kind": "pq",
   "topic": "Ethereum",
   "answer": "migrating",
-  "quote": "The Ethereum Foundation has a dedicated post-quantum research team, and a structured \"Lean Ethereum\" roadmap targeting 2029 for full post-quantum protection",
+  "quote": "The Hegot\u00e1 network upgrade is set to let accounts opt in to quantum-safe signatures.",
   "models": {
    "primary": "gemini-3.5-flash-lite",
    "secondary": "gemini-3.1-flash-lite"
   },
   "url": "https://ethereum.org/roadmap/security/quantum-resistance/",
-  "checked": "2026-12-02"
+  "checked": "2026-12-24"
  },
  "btc-p2pk": {
   "kind": "figure",

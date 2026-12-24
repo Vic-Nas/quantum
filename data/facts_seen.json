@@ -1,5 +1,5 @@
 {
- "Chrome / Firefox": "3a35ff713746",
+ "Chrome / Firefox": "1d53c4cc8c6d",
  "Signal": "b46cd46a0c82",
  "iMessage": "dae268f9a609",
  "SSH": "e377af3dbc21",
@@ -9,6 +9,6 @@
  "btc-exposed-keys": "2dbf12ca0b8d",
  "btc-p2pk": "2dbf12ca0b8d",
  "btc-dormant": "5fefa965ef8f",
- "Ethereum": "0536b3a103de",
+ "Ethereum": "424d47f183fc",
  "eth-exposed": "5fefa965ef8f"
 }
