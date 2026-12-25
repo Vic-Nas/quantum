@@ -1,15 +1,15 @@
 {
  "fetched": 100,
- "processed": 86,
+ "processed": 10,
  "counts": {
   "A": 0,
   "B": 0,
-  "drop": 86,
+  "drop": 10,
   "retry": 0,
   "gave_up": 0
  },
  "source_errors": {
-  "arxiv": "GET failed: https://export.arxiv.org/api/query?search_query=abs%3A%22elliptic+curve%22+AND+abs%3A%22logical+qubits%22&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending: The read operation timed out"
+  "arxiv": "GET failed: https://export.arxiv.org/api/query?search_query=abs%3Asecp256k1+AND+abs%3Aquantum&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending: HTTP Error 429: Unknown Error"
  },
  "auto_applied": 0,
  "held": 0,
@@ -18,5 +18,5 @@
  },
  "queue_size": 0,
  "dry": false,
- "run_at": "2026-12-24T05:24:23+00:00"
+ "run_at": "2026-12-25T05:31:48+00:00"
 }
