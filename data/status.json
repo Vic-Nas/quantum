@@ -1,15 +1,15 @@
 {
  "fetched": 100,
- "processed": 2,
+ "processed": 78,
  "counts": {
   "A": 0,
   "B": 0,
-  "drop": 2,
+  "drop": 78,
   "retry": 0,
   "gave_up": 0
  },
  "source_errors": {
-  "arxiv": "GET failed: https://export.arxiv.org/api/query?search_query=au%3ABabbush&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending: HTTP Error 429: Too Many Requests"
+  "arxiv": "GET failed: https://export.arxiv.org/api/query?search_query=abs%3A%22elliptic+curve%22+AND+abs%3A%22logical+qubits%22&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending: HTTP Error 429: Unknown Error"
  },
  "auto_applied": 0,
  "held": 0,
@@ -18,5 +18,5 @@
  },
  "queue_size": 0,
  "dry": false,
- "run_at": "2026-12-30T05:33:03+00:00"
+ "run_at": "2026-12-31T05:21:57+00:00"
 }
